@@ -1,1 +1,3 @@
 /sitemap.xml /sitemap-index.xml 301
+/blog/webdex /blog/ 301
+/blog/webdex/ /blog/ 301
