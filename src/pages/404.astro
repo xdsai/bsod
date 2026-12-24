@@ -1,0 +1,32 @@
+---
+// without this file cloudflare pages answers every unknown url with the homepage and a 200
+import BaseHead from '../components/BaseHead.astro';
+import '../styles/fonts.css';
+import '../styles/bsod.css';
+import '../styles/crt-effects.css';
+import '../styles/blog.css';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <BaseHead title="404 :: PAGE_FAULT_IN_NONPAGED_AREA" description="this page doesn't exist." />
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <div class="crt">
+    <div class="crt-screen">
+      <div class="blog-container">
+        <header class="blog-header">
+          <h1 class="glow">PAGE_FAULT_IN_NONPAGED_AREA</h1>
+          <p>404. this page doesn't exist, or it did and i deleted it.</p>
+        </header>
+        <div class="blog-separator">
+          ════════════════════════════════════════════════════════════
+        </div>
+        <p><a href="/">home</a> · <a href="/blog/">error logs</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
